@@ -1,3 +1,4 @@
+# 中缀表达式转后缀表达式（调度场算法）
 def infixToPostfix(s):
     precedence = {'+':1, '-':1, '*':2, '/':2}
     stack = []
